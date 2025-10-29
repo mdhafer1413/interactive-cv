@@ -22,7 +22,7 @@ header {
   box-shadow: 0 4px 12px rgba(0,0,0,0.2);
 }
 
-header h1 { margin: 0; font-size: 2.2em; }
+header h1 { margin: 0; font-size: 1.8em; }
 header p { font-size: 1.1em; margin: 10px 0 20px; }
 
 .lang-switch button {
@@ -151,3 +151,4 @@ footer a:hover { text-decoration: underline; }
 .close-btn:hover { color: #005a9e; }
 
 * { transition: all 0.3s ease; }
+
